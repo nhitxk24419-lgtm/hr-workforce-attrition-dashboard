@@ -12,6 +12,26 @@ A three-page Power BI report that compares headcount with plan, breaks down why 
 
 Slicers for department, location, job level, and year filter the report.
 
+## Screenshots
+
+**Workforce and planning (2025)**
+
+![Workforce and planning page](images/01_workforce_planning.png)
+
+**Attrition analysis (2025)**
+
+![Attrition analysis page](images/02_attrition_analysis.png)
+
+**Retention factors (2023–2025)**
+
+![Retention factors page](images/03_retention_factors.png)
+
+## Findings
+
+- **Headcount.** Headcount grew from 622 to 999 over three years and ended 80 people (7.4%) below plan.
+- **Restructuring.** In 2025, 95 of 144 exits came from a single restructuring in June.
+- **Engagement.** Employees with engagement scores of 1–2 left voluntarily at 11.4% a year, against 0.9% for scores of 4–5. Performance rating and salary showed much smaller differences.
+
 ## Dataset at a glance
 
 | Item | Value |
